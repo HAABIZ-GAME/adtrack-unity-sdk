@@ -1,0 +1,2 @@
+-keep class games.haabiz.adtrack.ReferrerBridge { *; }
+-keep class games.haabiz.adtrack.MetaReferrerBridge { *; }
