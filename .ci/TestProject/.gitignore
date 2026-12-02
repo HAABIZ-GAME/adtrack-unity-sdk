@@ -1,0 +1,9 @@
+Library/
+Temp/
+Logs/
+UserSettings/
+obj/
+build/
+Assets/Ci.unity*
+*.csproj
+*.sln
