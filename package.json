@@ -1,0 +1,32 @@
+{
+  "name": "appsflyer-unity-plugin",
+  "version": "0.0.1",
+  "displayName": "Haabiz AdTrack",
+  "description": "Haabiz Games ad attribution SDK for Unity games. Includes an optional AppsFlyer-compatible API layer. Not affiliated with AppsFlyer.",
+  "unity": "6000.0",
+  "license": "MIT",
+  "documentationUrl": "https://github.com/HAABIZ-GAME/adtrack-unity-sdk#readme",
+  "changelogUrl": "https://github.com/HAABIZ-GAME/adtrack-unity-sdk/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/HAABIZ-GAME/adtrack-unity-sdk/blob/main/LICENSE.md",
+  "keywords": [
+    "analytics",
+    "attribution",
+    "ad attribution",
+    "install referrer",
+    "skadnetwork",
+    "deep link",
+    "adtrack",
+    "haabiz"
+  ],
+  "author": {
+    "name": "HAABIZ",
+    "url": "https://github.com/HAABIZ-GAME"
+  },
+  "samples": [
+    {
+      "displayName": "Basic",
+      "description": "Init, a player id, and a local client event.",
+      "path": "Samples~/Basic"
+    }
+  ]
+}

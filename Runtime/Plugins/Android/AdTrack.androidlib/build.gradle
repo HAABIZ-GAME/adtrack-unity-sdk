@@ -1,0 +1,22 @@
+apply plugin: 'com.android.library'
+
+dependencies {
+    compileOnly 'com.android.installreferrer:installreferrer:2.1'
+}
+
+android {
+    compileSdkVersion 36
+
+    defaultConfig {
+        minSdkVersion 24
+        targetSdkVersion 36
+        consumerProguardFiles 'proguard-rules.pro'
+    }
+
+    sourceSets {
+        main {
+            manifest.srcFile 'AndroidManifest.xml'
+            java.srcDirs = ['src']
+        }
+    }
+}
